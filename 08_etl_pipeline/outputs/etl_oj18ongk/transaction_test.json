@@ -1,0 +1,7 @@
+{
+  "evidence": "postgresql_temp_fk_fixture",
+  "fk_rejected": true,
+  "parent_rows_after": 0,
+  "child_rows_after": 0,
+  "status": "pass"
+}

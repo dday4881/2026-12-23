@@ -1,0 +1,86 @@
+﻿table,column,type,udt,nullable
+chunk_embeddings,chunk_id,text,text,NO
+chunk_embeddings,model_key,text,text,NO
+chunk_embeddings,embedding,USER-DEFINED,vector,NO
+document_chunks,chunk_id,text,text,NO
+document_chunks,record_id,text,text,NO
+document_chunks,source_chunk_id,text,text,NO
+document_chunks,start_char,integer,int4,NO
+document_chunks,end_char,integer,int4,NO
+document_chunks,chunk_size,integer,int4,NO
+document_chunks,overlap,integer,int4,NO
+document_chunks,text,text,text,NO
+document_chunks,payload_sha256,text,text,NO
+document_records,record_id,text,text,NO
+document_records,source_sha256,text,text,NO
+document_records,page_number,integer,int4,YES
+document_records,content_type,text,text,NO
+document_records,text,text,text,NO
+document_records,metadata,jsonb,jsonb,NO
+document_records,payload_sha256,text,text,NO
+embedding_models,model_key,text,text,NO
+embedding_models,contract,jsonb,jsonb,NO
+etl_errors,error_id,bigint,int8,NO
+etl_errors,run_id,text,text,NO
+etl_errors,phase,text,text,NO
+etl_errors,error_code,text,text,NO
+etl_errors,created_at,timestamp with time zone,timestamptz,YES
+etl_run_items,run_id,text,text,NO
+etl_run_items,table_name,text,text,NO
+etl_run_items,attempted,integer,int4,NO
+etl_run_items,inserted,integer,int4,NO
+etl_run_items,skipped,integer,int4,NO
+etl_runs,run_id,text,text,NO
+etl_runs,phase,text,text,NO
+etl_runs,status,text,text,NO
+etl_runs,started_at,timestamp with time zone,timestamptz,NO
+etl_runs,finished_at,timestamp with time zone,timestamptz,YES
+etl_runs,quality_status,text,text,NO
+excel_records,excel_id,text,text,NO
+excel_records,source_sha256,text,text,NO
+excel_records,sheet,text,text,NO
+excel_records,excel_row,integer,int4,NO
+excel_records,values_json,jsonb,jsonb,NO
+excel_records,payload_sha256,text,text,NO
+image_assets,asset_id,text,text,NO
+image_assets,source_sha256,text,text,NO
+image_assets,relative_path,text,text,NO
+image_assets,output_sha256,text,text,NO
+image_assets,shape,jsonb,jsonb,NO
+image_assets,label,text,text,NO
+image_assets,review_status,text,text,NO
+image_assets,payload_sha256,text,text,NO
+iris_records,record_id,text,text,NO
+iris_records,source_sha256,text,text,NO
+iris_records,rules_version,text,text,NO
+iris_records,schema_sha256,text,text,NO
+iris_records,sample_id,integer,int4,NO
+iris_records,sepal_length_cm,double precision,float8,NO
+iris_records,sepal_width_cm,double precision,float8,NO
+iris_records,petal_length_cm,double precision,float8,NO
+iris_records,petal_width_cm,double precision,float8,NO
+iris_records,petal_area_proxy,double precision,float8,NO
+iris_records,petal_ratio,double precision,float8,NO
+iris_records,target,smallint,int2,NO
+iris_records,species,text,text,NO
+iris_records,payload_sha256,text,text,NO
+pdf_table_rows,table_row_id,text,text,NO
+pdf_table_rows,source_sha256,text,text,NO
+pdf_table_rows,page_number,integer,int4,NO
+pdf_table_rows,row_number,integer,int4,NO
+pdf_table_rows,biber_version,text,text,NO
+pdf_table_rows,biblatex_version,text,text,NO
+pdf_table_rows,payload_sha256,text,text,NO
+source_files,source_sha256,text,text,NO
+source_files,source_file,text,text,NO
+source_files,source_url,text,text,NO
+source_files,license,text,text,NO
+source_files,kind,text,text,NO
+source_files,payload_sha256,text,text,NO
+structured_records,record_id,text,text,NO
+structured_records,source_sha256,text,text,NO
+structured_records,rules_version,text,text,NO
+structured_records,schema_sha256,text,text,NO
+structured_records,mapping_sha256,text,text,NO
+structured_records,values_json,jsonb,jsonb,NO
+structured_records,payload_sha256,text,text,NO

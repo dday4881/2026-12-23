@@ -1,0 +1,13 @@
+{
+  "run_id": "etl_70ya5hq5",
+  "step": "audit",
+  "status": "failed",
+  "quality_status": "review_required",
+  "training_approved": false,
+  "db_status": "not_run",
+  "embedding_status": "not_run",
+  "started_at": "2026-12-23T01:51:46.615551+00:00",
+  "error_type": "ValueError",
+  "error_message": "최근 수신 미완료. 경로를 확인하고 receive를 다시 실행하세요.",
+  "finished_at": "2026-12-23T01:51:46.616565+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "embedding_status": "preview_only",
+  "chunk_ids": [
+    "c6839400b3c735ed5b2fefd2944e5bbe9828c7de66eab828fe859025750251a0",
+    "a24ee7354dae18c0fa376a01ccee1de42813d5fc3f8e7c1f78852b6dfff908b0"
+  ],
+  "shape": [
+    2,
+    384
+  ],
+  "dtype": "float32",
+  "norms": [
+    1.0,
+    1.0
+  ],
+  "model_key": "3fc200aae739047af734ad4324fcc1df91fc59f0d4f2bfefa78077a9d5e67350"
+}

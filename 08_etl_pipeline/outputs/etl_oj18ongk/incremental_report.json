@@ -1,0 +1,152 @@
+{
+  "relational": {
+    "run_id": "25b73f142bf347e1abb5c0b403b9a1d3",
+    "stats": {
+      "source_files": {
+        "attempted": 5,
+        "inserted": 0,
+        "skipped": 5
+      },
+      "iris_records": {
+        "attempted": 0,
+        "inserted": 0,
+        "skipped": 0
+      },
+      "document_records": {
+        "attempted": 59,
+        "inserted": 0,
+        "skipped": 59
+      },
+      "document_chunks": {
+        "attempted": 427,
+        "inserted": 0,
+        "skipped": 427
+      },
+      "pdf_table_rows": {
+        "attempted": 41,
+        "inserted": 0,
+        "skipped": 41
+      },
+      "excel_records": {
+        "attempted": 150,
+        "inserted": 0,
+        "skipped": 150
+      },
+      "image_assets": {
+        "attempted": 1,
+        "inserted": 0,
+        "skipped": 1
+      },
+      "structured_records": {
+        "attempted": 13611,
+        "inserted": 0,
+        "skipped": 13611
+      }
+    },
+    "evidence": [
+      {
+        "run_id": "25b73f142bf347e1abb5c0b403b9a1d3",
+        "table_name": "document_chunks",
+        "attempted": 427,
+        "inserted": 0,
+        "skipped": 427
+      },
+      {
+        "run_id": "25b73f142bf347e1abb5c0b403b9a1d3",
+        "table_name": "document_records",
+        "attempted": 59,
+        "inserted": 0,
+        "skipped": 59
+      },
+      {
+        "run_id": "25b73f142bf347e1abb5c0b403b9a1d3",
+        "table_name": "excel_records",
+        "attempted": 150,
+        "inserted": 0,
+        "skipped": 150
+      },
+      {
+        "run_id": "25b73f142bf347e1abb5c0b403b9a1d3",
+        "table_name": "image_assets",
+        "attempted": 1,
+        "inserted": 0,
+        "skipped": 1
+      },
+      {
+        "run_id": "25b73f142bf347e1abb5c0b403b9a1d3",
+        "table_name": "iris_records",
+        "attempted": 0,
+        "inserted": 0,
+        "skipped": 0
+      },
+      {
+        "run_id": "25b73f142bf347e1abb5c0b403b9a1d3",
+        "table_name": "pdf_table_rows",
+        "attempted": 41,
+        "inserted": 0,
+        "skipped": 41
+      },
+      {
+        "run_id": "25b73f142bf347e1abb5c0b403b9a1d3",
+        "table_name": "source_files",
+        "attempted": 5,
+        "inserted": 0,
+        "skipped": 5
+      },
+      {
+        "run_id": "25b73f142bf347e1abb5c0b403b9a1d3",
+        "table_name": "structured_records",
+        "attempted": 13611,
+        "inserted": 0,
+        "skipped": 13611
+      }
+    ]
+  },
+  "embedding": {
+    "run_id": "14eb7d60e22b4545a7bdfaf39298ab44",
+    "stats": {
+      "attempted": 427,
+      "inserted": 0,
+      "skipped": 427
+    },
+    "encoded": 0,
+    "model_key": "3fc200aae739047af734ad4324fcc1df91fc59f0d4f2bfefa78077a9d5e67350",
+    "evidence": [
+      {
+        "run_id": "14eb7d60e22b4545a7bdfaf39298ab44",
+        "table_name": "chunk_embeddings",
+        "attempted": 427,
+        "inserted": 0,
+        "skipped": 427
+      }
+    ]
+  },
+  "isolated": [
+    {
+      "run": "PDF first",
+      "attempted": 426,
+      "inserted": 426,
+      "skipped": 0,
+      "total_after": 426,
+      "evidence": "postgresql_temp_key_table"
+    },
+    {
+      "run": "PDF + other documents",
+      "attempted": 427,
+      "inserted": 1,
+      "skipped": 426,
+      "total_after": 427,
+      "evidence": "postgresql_temp_key_table"
+    },
+    {
+      "run": "Same input",
+      "attempted": 427,
+      "inserted": 0,
+      "skipped": 427,
+      "total_after": 427,
+      "evidence": "postgresql_temp_key_table"
+    }
+  ],
+  "passed": true,
+  "vector_fingerprint": "2cca4e8d97b3650bccfac21d1df3961112fdb58de1e7c2b56cf3782acf2475b5"
+}

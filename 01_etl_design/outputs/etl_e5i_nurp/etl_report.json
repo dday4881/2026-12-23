@@ -1,0 +1,13 @@
+{
+  "run_id": "etl_e5i_nurp",
+  "step": "audit",
+  "status": "failed",
+  "quality_status": "review_required",
+  "training_approved": false,
+  "db_status": "not_run",
+  "embedding_status": "not_run",
+  "started_at": "2026-12-23T02:16:20.967825+00:00",
+  "error_type": "ValueError",
+  "error_message": "누락/해시 불일치: extracted_tables.csv",
+  "finished_at": "2026-12-23T02:16:20.975563+00:00"
+}

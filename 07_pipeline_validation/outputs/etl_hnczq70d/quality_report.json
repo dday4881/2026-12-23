@@ -1,0 +1,75 @@
+{
+  "quality_status": "review_required",
+  "training_approved": false,
+  "checks": [
+    {
+      "rule_id": "ETL-001",
+      "status": "pass",
+      "evidence": "source & manifest SHA-256 (files)"
+    },
+    {
+      "rule_id": "ETL-002",
+      "status": "pass",
+      "evidence": "mapping / type / input schema"
+    },
+    {
+      "rule_id": "ETL-003",
+      "status": "pass",
+      "evidence": "DB actual per-key counts"
+    },
+    {
+      "rule_id": "ETL-004",
+      "status": "pass",
+      "evidence": "PK and exact stored rows"
+    },
+    {
+      "rule_id": "ETL-005",
+      "status": "pass",
+      "evidence": "DB FK / matching rows"
+    },
+    {
+      "rule_id": "ETL-006",
+      "status": "pass",
+      "evidence": "actual pgvector count/dimension/norm and model contract"
+    },
+    {
+      "rule_id": "ETL-007",
+      "status": "pass",
+      "evidence": "file source/page/offset/coverage; DB values checked when connected"
+    },
+    {
+      "rule_id": "ETL-008",
+      "status": "not_run",
+      "evidence": "not yet repeated"
+    },
+    {
+      "rule_id": "BEAN-001",
+      "status": "pass",
+      "evidence": "DB input 13611, candidate 13543, pairs 68"
+    }
+  ],
+  "counts": {
+    "source_files": 5,
+    "iris_records": 0,
+    "document_records": 59,
+    "document_chunks": 427,
+    "pdf_table_rows": 41,
+    "excel_records": 150,
+    "image_assets": 1,
+    "structured_records": 13611
+  },
+  "verified_db_counts": {
+    "source_files": 5,
+    "iris_records": 0,
+    "document_records": 59,
+    "document_chunks": 427,
+    "pdf_table_rows": 41,
+    "excel_records": 150,
+    "image_assets": 1,
+    "structured_records": 13611,
+    "chunk_embeddings": 427
+  },
+  "db_status": "verified_review_only",
+  "embedding_status": "verified_review_only",
+  "technical_complete": false
+}

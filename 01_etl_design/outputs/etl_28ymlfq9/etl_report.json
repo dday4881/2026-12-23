@@ -1,0 +1,13 @@
+{
+  "run_id": "etl_28ymlfq9",
+  "step": "audit",
+  "status": "failed",
+  "quality_status": "review_required",
+  "training_approved": false,
+  "db_status": "not_run",
+  "embedding_status": "not_run",
+  "started_at": "2026-12-23T01:51:36.859080+00:00",
+  "error_type": "AttributeError",
+  "error_message": "환경/로그 확인 필요; 접속정보 보호",
+  "finished_at": "2026-12-23T01:51:36.861644+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "e62b20ff61244793bb436865cce86594",
+  "stats": {
+    "attempted": 427,
+    "inserted": 0,
+    "skipped": 427
+  },
+  "encoded": 0,
+  "model_key": "3fc200aae739047af734ad4324fcc1df91fc59f0d4f2bfefa78077a9d5e67350",
+  "evidence": [
+    {
+      "run_id": "e62b20ff61244793bb436865cce86594",
+      "table_name": "chunk_embeddings",
+      "attempted": 427,
+      "inserted": 0,
+      "skipped": 427
+    }
+  ]
+}

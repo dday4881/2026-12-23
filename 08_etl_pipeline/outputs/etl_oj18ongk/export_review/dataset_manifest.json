@@ -1,0 +1,95 @@
+{
+  "quality_status": "review_required",
+  "training_approved": false,
+  "features": [
+    "Area",
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "AspectRation",
+    "Eccentricity",
+    "ConvexArea",
+    "EquivDiameter",
+    "Extent",
+    "Solidity",
+    "roundness",
+    "Compactness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor3",
+    "ShapeFactor4"
+  ],
+  "label": "target",
+  "db": "day04_etl",
+  "schema": "day04_lab",
+  "model_key": "3fc200aae739047af734ad4324fcc1df91fc59f0d4f2bfefa78077a9d5e67350",
+  "input_audit": {
+    "input_status": "verified_files",
+    "quality_status": "review_required",
+    "training_approved": false,
+    "counts": {
+      "source_files": 5,
+      "iris_records": 0,
+      "document_records": 59,
+      "document_chunks": 427,
+      "pdf_table_rows": 41,
+      "excel_records": 150,
+      "image_assets": 1,
+      "structured_records": 13611
+    },
+    "class_counts": {
+      "SEKER": 2027,
+      "BARBUNYA": 1322,
+      "BOMBAY": 522,
+      "CALI": 1630,
+      "HOROZ": 1928,
+      "SIRA": 2636,
+      "DERMASON": 3546
+    },
+    "collection_status": {
+      "not_run": 2,
+      "success": 2
+    },
+    "chunks_by_source": {
+      "c2c7761b8337424babbbdee777be8dd190ba110b2ccbe2b70f4cc5ac3d1d4b34": 426,
+      "fb47468a2cd3953c7131431991afcc6a2703f14640520102eea0a685a7e8d6de": 1
+    },
+    "collection_manifest_sha256": "d35842c43ca23c3c6cef4cf2509d3955e6fb33bc7027cc5cc73d0e8563a43947",
+    "structured_manifest_sha256": "6f2c270907fa6ebaa6c154aa78dc73f781185d05968abd2ee17599724a7f56e3",
+    "unstructured_manifest_sha256": "9e61cb27c2fbdae1f38e946435969d1a2027316b483c5bd4c1c268eb9777023c",
+    "embedding_status": "not_run",
+    "db_status": "not_run",
+    "structured_mode": "mapped",
+    "mapped_payload_sha256": "3cccb5f748e6441c8cba4dc15cd7e104ea5d166a2caee256406c2f575d282fb6",
+    "mapping_sha256": "d081abd35e1028a50a6e1c68bd114df05cd11838bf2bfa11c5d7ccbc45bbc692",
+    "dataset": "dry_bean",
+    "day21_handoff_sha256": "b3391411aa5c0b22a56fbc91f402fc7f589ddb09a15e0ae7d6a7204490c35f15",
+    "input_origin": "bundled"
+  },
+  "split_policy": "13,611 mapped; keep first of equal pairs only in 12/28 review copy; fit on train only",
+  "image_base": "export_review",
+  "image_assets": [
+    {
+      "asset_id": "faad2bf122b0bba61ac4abcba6900ab4eaac41fbcb20b1fedd7b640d89ff9491",
+      "source_sha256": "596aa1e7cb875eb79f437e310381d26b338a81c2da23439704a73c4651e8c4bb",
+      "relative_path": "images/chelsea.png",
+      "output_sha256": "dcc92b5392e3e1e1ebe8f77c4842f83a8127e66bc0258ec802ae29c00c4701ef",
+      "shape": [
+        224,
+        224,
+        3
+      ],
+      "label": "cat",
+      "review_status": "review_required",
+      "payload_sha256": "1d8c129386f558c8a554cb4f1f78ca46b7f092bfb24c216d53f49e67064eb8d6"
+    }
+  ],
+  "files": {
+    "mapped_records.jsonl": "e4224400c0d704d133dd315ff0662e2bdbb11a200495fa3df65bcf8f714b44d2",
+    "day28/dry_bean.csv": "af60566fc5a311f15a3367484232f60efae463cff688e25faf7f3a99a3b14f89",
+    "day28/duplicate_pairs.csv": "1b4421eb6584af79f5ea2316e103fbbf28ef03f835bfeddc7e72d78484f3b204",
+    "day28/README.md": "ec8b739f48ded4e782f65487817f3d6e8c3b80cba8c64d605e9799665ee1608f",
+    "day28/day28_manifest.json": "492c31ed9c42883cba99721911f032d7ba623c6f4fd1ee5b8946993cfc20189a",
+    "images/chelsea.png": "dcc92b5392e3e1e1ebe8f77c4842f83a8127e66bc0258ec802ae29c00c4701ef"
+  }
+}

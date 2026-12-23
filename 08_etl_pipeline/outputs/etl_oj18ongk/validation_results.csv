@@ -1,0 +1,10 @@
+﻿rule_id,status,evidence
+ETL-001,pass,source & manifest SHA-256 (files)
+ETL-002,pass,mapping / type / input schema
+ETL-003,pass,DB actual per-key counts
+ETL-004,pass,PK and exact stored rows
+ETL-005,pass,DB FK / matching rows
+ETL-006,pass,actual pgvector count/dimension/norm and model contract
+ETL-007,pass,file source/page/offset/coverage; DB values checked when connected
+ETL-008,pass,actual repeat load inserted=0
+BEAN-001,pass,"DB input 13611, candidate 13543, pairs 68"

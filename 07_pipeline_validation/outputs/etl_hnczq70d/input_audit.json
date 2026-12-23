@@ -1,0 +1,43 @@
+{
+  "input_status": "verified_files",
+  "quality_status": "review_required",
+  "training_approved": false,
+  "counts": {
+    "source_files": 5,
+    "iris_records": 0,
+    "document_records": 59,
+    "document_chunks": 427,
+    "pdf_table_rows": 41,
+    "excel_records": 150,
+    "image_assets": 1,
+    "structured_records": 13611
+  },
+  "class_counts": {
+    "SEKER": 2027,
+    "BARBUNYA": 1322,
+    "BOMBAY": 522,
+    "CALI": 1630,
+    "HOROZ": 1928,
+    "SIRA": 2636,
+    "DERMASON": 3546
+  },
+  "collection_status": {
+    "not_run": 2,
+    "success": 2
+  },
+  "chunks_by_source": {
+    "c2c7761b8337424babbbdee777be8dd190ba110b2ccbe2b70f4cc5ac3d1d4b34": 426,
+    "fb47468a2cd3953c7131431991afcc6a2703f14640520102eea0a685a7e8d6de": 1
+  },
+  "collection_manifest_sha256": "d35842c43ca23c3c6cef4cf2509d3955e6fb33bc7027cc5cc73d0e8563a43947",
+  "structured_manifest_sha256": "6f2c270907fa6ebaa6c154aa78dc73f781185d05968abd2ee17599724a7f56e3",
+  "unstructured_manifest_sha256": "9e61cb27c2fbdae1f38e946435969d1a2027316b483c5bd4c1c268eb9777023c",
+  "embedding_status": "not_run",
+  "db_status": "not_run",
+  "structured_mode": "mapped",
+  "mapped_payload_sha256": "3cccb5f748e6441c8cba4dc15cd7e104ea5d166a2caee256406c2f575d282fb6",
+  "mapping_sha256": "d081abd35e1028a50a6e1c68bd114df05cd11838bf2bfa11c5d7ccbc45bbc692",
+  "dataset": "dry_bean",
+  "day21_handoff_sha256": "b3391411aa5c0b22a56fbc91f402fc7f589ddb09a15e0ae7d6a7204490c35f15",
+  "input_origin": "bundled"
+}

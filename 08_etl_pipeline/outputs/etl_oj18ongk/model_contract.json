@@ -1,0 +1,18 @@
+{
+  "model_key": "3fc200aae739047af734ad4324fcc1df91fc59f0d4f2bfefa78077a9d5e67350",
+  "contract": {
+    "model_id": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "dimension": 384,
+    "max_seq_length": 512,
+    "normalize": true,
+    "passage_prefix": "passage: ",
+    "query_prefix": "query: ",
+    "pooling": "model_config_mean",
+    "sentence_transformers": "6.3.0",
+    "transformers": "5.24.0",
+    "torch": "2.15.0+cu132",
+    "dtype": "float32"
+  },
+  "batch_size": 16
+}

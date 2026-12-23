@@ -1,0 +1,103 @@
+{
+  "run_id": "80f998e8dd8d47e38d0e1c59937144fb",
+  "stats": {
+    "source_files": {
+      "attempted": 5,
+      "inserted": 1,
+      "skipped": 4
+    },
+    "iris_records": {
+      "attempted": 0,
+      "inserted": 0,
+      "skipped": 0
+    },
+    "document_records": {
+      "attempted": 59,
+      "inserted": 0,
+      "skipped": 59
+    },
+    "document_chunks": {
+      "attempted": 427,
+      "inserted": 0,
+      "skipped": 427
+    },
+    "pdf_table_rows": {
+      "attempted": 41,
+      "inserted": 0,
+      "skipped": 41
+    },
+    "excel_records": {
+      "attempted": 150,
+      "inserted": 0,
+      "skipped": 150
+    },
+    "image_assets": {
+      "attempted": 1,
+      "inserted": 0,
+      "skipped": 1
+    },
+    "structured_records": {
+      "attempted": 13611,
+      "inserted": 13611,
+      "skipped": 0
+    }
+  },
+  "evidence": [
+    {
+      "run_id": "80f998e8dd8d47e38d0e1c59937144fb",
+      "table_name": "document_chunks",
+      "attempted": 427,
+      "inserted": 0,
+      "skipped": 427
+    },
+    {
+      "run_id": "80f998e8dd8d47e38d0e1c59937144fb",
+      "table_name": "document_records",
+      "attempted": 59,
+      "inserted": 0,
+      "skipped": 59
+    },
+    {
+      "run_id": "80f998e8dd8d47e38d0e1c59937144fb",
+      "table_name": "excel_records",
+      "attempted": 150,
+      "inserted": 0,
+      "skipped": 150
+    },
+    {
+      "run_id": "80f998e8dd8d47e38d0e1c59937144fb",
+      "table_name": "image_assets",
+      "attempted": 1,
+      "inserted": 0,
+      "skipped": 1
+    },
+    {
+      "run_id": "80f998e8dd8d47e38d0e1c59937144fb",
+      "table_name": "iris_records",
+      "attempted": 0,
+      "inserted": 0,
+      "skipped": 0
+    },
+    {
+      "run_id": "80f998e8dd8d47e38d0e1c59937144fb",
+      "table_name": "pdf_table_rows",
+      "attempted": 41,
+      "inserted": 0,
+      "skipped": 41
+    },
+    {
+      "run_id": "80f998e8dd8d47e38d0e1c59937144fb",
+      "table_name": "source_files",
+      "attempted": 5,
+      "inserted": 1,
+      "skipped": 4
+    },
+    {
+      "run_id": "80f998e8dd8d47e38d0e1c59937144fb",
+      "table_name": "structured_records",
+      "attempted": 13611,
+      "inserted": 13611,
+      "skipped": 0
+    }
+  ]
+}

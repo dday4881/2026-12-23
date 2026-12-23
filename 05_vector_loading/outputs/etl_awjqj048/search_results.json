@@ -1,0 +1,57 @@
+[
+  {
+    "chunk_id": "3608b04ab18026b549b18d8620f30c176d19c2e3cad54c4c3cc795511e7b531e",
+    "source_file": "nginx_index.html",
+    "page_number": null,
+    "start_char": 0,
+    "end_char": 273,
+    "text": "Welcome to nginx!\nIf you see this page, the nginx web server is successfully installed and\nworking. Further configuration is required.\nFor online documentation and support please refer to\nnginx.org\n.\nCommercial support is available at\nnginx.com\n.\nThank you for using nginx.",
+    "distance": 0.11179211402558586,
+    "rank": 1,
+    "model_key": "3fc200aae739047af734ad4324fcc1df91fc59f0d4f2bfefa78077a9d5e67350"
+  },
+  {
+    "chunk_id": "50e3e41a5800a0bfa88813c61737e2502816d8ec105ec5d530f545a62fa6b7b0",
+    "source_file": "biber.pdf",
+    "page_number": 25,
+    "start_char": 900,
+    "end_char": 1250,
+    "text": "This can get a bit tricky on\nsome OSes (like Windows) so it’s safer to set them in the config file. noinit allows\nyou to ignore parts of a name when generating initials.  This is done using Perl\nregular expressions which specify what to ignore. You can specific multiple regular\nexpressions and they will be removed from the name before it is passed ",
+    "distance": 0.14531984492182848,
+    "rank": 2,
+    "model_key": "3fc200aae739047af734ad4324fcc1df91fc59f0d4f2bfefa78077a9d5e67350"
+  },
+  {
+    "chunk_id": "1a85c4ae149c3fdedfa67fa3aa0516ed17f34684b309eff9793c8b5aeaa6a1cc",
+    "source_file": "biber.pdf",
+    "page_number": 25,
+    "start_char": 600,
+    "end_char": 950,
+    "text": "tance rules and\nmodify them to your needs. See section 3.14.\n\n\n3.1.4. The noinit option\n\nThe value of the noinit option can only be set in the config file and not on the\ncommand line. This is because the values are Perl regular expressions and would\nneed special quoting to set on the command line.  This can get a bit tricky on\nsome OSes (like Windo",
+    "distance": 0.15052976755708813,
+    "rank": 3,
+    "model_key": "3fc200aae739047af734ad4324fcc1df91fc59f0d4f2bfefa78077a9d5e67350"
+  },
+  {
+    "chunk_id": "9a9691ad5989b74cd602275d88260e2e137ee0c689d9e958ac1eede67be645a8",
+    "source_file": "biber.pdf",
+    "page_number": 10,
+    "start_char": 1800,
+    "end_char": 1908,
+    "text": "y specify via Biblatex. The config file is\n\n 9Biblatex Control File\n\n\n\n                                   10",
+    "distance": 0.15146150733644903,
+    "rank": 4,
+    "model_key": "3fc200aae739047af734ad4324fcc1df91fc59f0d4f2bfefa78077a9d5e67350"
+  },
+  {
+    "chunk_id": "b7ea8651e488338f5f3e58e88d4f810c050fe67226d4c025996bb317c0b123ae",
+    "source_file": "biber.pdf",
+    "page_number": 55,
+    "start_char": 1500,
+    "end_char": 1719,
+    "text": "do on Unix-like\n     systems)\n   • cd dist/<arch>\n   • build.sh (build.bat on Windows)\n\n\n\n 19On Unix-like systems, you may need to specify a full path to the scripts e.g. ./Build\n\n\n\n                                   55",
+    "distance": 0.15316841462756403,
+    "rank": 5,
+    "model_key": "3fc200aae739047af734ad4324fcc1df91fc59f0d4f2bfefa78077a9d5e67350"
+  }
+]

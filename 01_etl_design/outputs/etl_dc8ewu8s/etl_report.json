@@ -1,0 +1,35 @@
+{
+  "run_id": "etl_dc8ewu8s",
+  "step": "audit",
+  "status": "completed",
+  "quality_status": "review_required",
+  "training_approved": false,
+  "db_status": "not_run",
+  "embedding_status": "not_run",
+  "started_at": "2026-12-23T02:19:15.483553+00:00",
+  "input_audit": {
+    "input_status": "verified_files",
+    "scope": "manifest hashes and row counts; typed mapping and offsets in period 3",
+    "counts": {
+      "source_files": 5,
+      "structured_rows": 13611,
+      "document_records": 59,
+      "document_chunks": 427,
+      "pdf_table_rows": 41,
+      "excel_records": 150,
+      "image_assets": 1
+    },
+    "collection_status": {
+      "not_run": 2,
+      "success": 2
+    },
+    "quality_status": "review_required",
+    "training_approved": false,
+    "db_status": "not_run",
+    "embedding_status": "not_run",
+    "collection_manifest_sha256": "d35842c43ca23c3c6cef4cf2509d3955e6fb33bc7027cc5cc73d0e8563a43947",
+    "structured_manifest_sha256": "6f2c270907fa6ebaa6c154aa78dc73f781185d05968abd2ee17599724a7f56e3",
+    "unstructured_manifest_sha256": "9e61cb27c2fbdae1f38e946435969d1a2027316b483c5bd4c1c268eb9777023c"
+  },
+  "finished_at": "2026-12-23T02:19:15.671693+00:00"
+}

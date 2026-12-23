@@ -1,0 +1,75 @@
+{
+  "quality_status": "review_required",
+  "training_approved": false,
+  "features": [
+    "sepal_length_cm",
+    "sepal_width_cm",
+    "petal_length_cm",
+    "petal_width_cm",
+    "petal_area_proxy",
+    "petal_ratio"
+  ],
+  "label": "target",
+  "db": "day04_etl",
+  "schema": "day04_lab",
+  "model_key": "3fc200aae739047af734ad4324fcc1df91fc59f0d4f2bfefa78077a9d5e67350",
+  "input_audit": {
+    "input_status": "verified_files",
+    "quality_status": "review_required",
+    "training_approved": false,
+    "counts": {
+      "source_files": 5,
+      "iris_records": 150,
+      "document_records": 59,
+      "document_chunks": 427,
+      "pdf_table_rows": 41,
+      "excel_records": 150,
+      "image_assets": 1,
+      "structured_records": 0
+    },
+    "class_counts": {
+      "setosa": 50,
+      "versicolor": 50,
+      "virginica": 50
+    },
+    "collection_status": {
+      "not_run": 2,
+      "success": 2
+    },
+    "chunks_by_source": {
+      "c2c7761b8337424babbbdee777be8dd190ba110b2ccbe2b70f4cc5ac3d1d4b34": 426,
+      "fb47468a2cd3953c7131431991afcc6a2703f14640520102eea0a685a7e8d6de": 1
+    },
+    "collection_manifest_sha256": "d35842c43ca23c3c6cef4cf2509d3955e6fb33bc7027cc5cc73d0e8563a43947",
+    "structured_manifest_sha256": "7bb5afadf0d9b7d47db87c207e98dad05190943aa664c228ec651e250070f805",
+    "unstructured_manifest_sha256": "9e61cb27c2fbdae1f38e946435969d1a2027316b483c5bd4c1c268eb9777023c",
+    "embedding_status": "not_run",
+    "db_status": "not_run",
+    "structured_mode": "iris",
+    "mapped_payload_sha256": "282cd36b28b5054f7d73762adbf8e166922cb15e5bff405c2d0e3bd885fd91f3",
+    "mapping_sha256": null
+  },
+  "split_policy": "동일 측정값 그룹은 함께 분할, Train에만 fit; 12/28 사용 전 검토 필요",
+  "image_base": "export_review",
+  "image_assets": [
+    {
+      "asset_id": "faad2bf122b0bba61ac4abcba6900ab4eaac41fbcb20b1fedd7b640d89ff9491",
+      "source_sha256": "596aa1e7cb875eb79f437e310381d26b338a81c2da23439704a73c4651e8c4bb",
+      "relative_path": "images/chelsea.png",
+      "output_sha256": "dcc92b5392e3e1e1ebe8f77c4842f83a8127e66bc0258ec802ae29c00c4701ef",
+      "shape": [
+        224,
+        224,
+        3
+      ],
+      "label": "cat",
+      "review_status": "review_required",
+      "payload_sha256": "1d8c129386f558c8a554cb4f1f78ca46b7f092bfb24c216d53f49e67064eb8d6"
+    }
+  ],
+  "files": {
+    "iris_candidate.csv": "eb89656d184b7fc8d9a14a466d279bd56237f9672c9634d9984ecbdb5b9f9a3c",
+    "split_groups.csv": "d9ae8874df0263f0edcb9f37c551815cba70b3926dd69a4ca79f5250ccf17e3c",
+    "images/chelsea.png": "dcc92b5392e3e1e1ebe8f77c4842f83a8127e66bc0258ec802ae29c00c4701ef"
+  }
+}
